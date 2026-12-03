@@ -1,0 +1,2566 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GH청소나라 | 기업형 위생·특수청소 파트너</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0B192C;
+      --navy-mid: #162B49;
+      --royal-blue: #164194;
+      --royal-blue-hover: #103275;
+      --sky-brand: #0284C7;
+      --naver-green: #03C75A;
+      --naver-green-hover: #02B351;
+      --gold: #B45309;
+      --gold-amber: #D97706;
+      --kakao: #FEE500;
+      --kakao-hover: #F5DC00;
+      --kakao-text: #191919;
+      --stamp-red: #DC2626;
+      --bg-white: #FFFFFF;
+      --bg-surface: #F8FAFC;
+      --bg-stone: #F1F5F9;
+      --text-main: #0F172A;
+      --text-sub: #475569;
+      --text-muted: #64748B;
+      --border: #E2E8F0;
+      --border-strong: #CBD5E1;
+      --shadow-sm: 0 2px 6px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.07);
+      --shadow-lg: 0 20px 38px -10px rgba(15, 23, 42, 0.12);
+      --radius-md: 14px;
+      --radius-lg: 18px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: "Pretendard", "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+      color: var(--text-main);
+      background-color: var(--bg-white);
+      line-height: 1.6;
+      -webkit-text-size-adjust: 100%;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+    }
+
+    body {
+      font-family: "Pretendard", "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+      background-color: var(--bg-white);
+      color: var(--text-main);
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* 1. 상단 고정 네비게이션 */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      background: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .brand-logo-img {
+      display: block;
+      height: 50px;
+      width: auto;
+      max-width: 100%;
+      object-fit: contain;
+    }
+
+    .brand-text-wrap {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: #0B1324;
+      line-height: 1.15;
+    }
+
+    .brand-sub {
+      font-size: 10.5px;
+      font-weight: 700;
+      color: #5A6B82;
+      letter-spacing: 0.05em;
+    }
+
+    .desktop-nav {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .desktop-nav a {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--text-main);
+      transition: color 0.2s;
+      white-space: nowrap;
+    }
+
+    .desktop-nav a:hover {
+      color: var(--royal-blue);
+    }
+
+    .desktop-nav a.nav-blog-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #027A37;
+    }
+
+    .desktop-nav a.nav-blog-link:hover {
+      color: #015D2A;
+    }
+
+    .naver-n-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 18px;
+      height: 18px;
+      border-radius: 5px;
+      background-color: var(--naver-green);
+      color: #FFFFFF;
+      font-size: 11px;
+      font-weight: 900;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 800;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.15s, box-shadow 0.2s, background-color 0.2s, border-color 0.2s;
+      white-space: nowrap;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-kakao {
+      background-color: var(--kakao);
+      color: var(--kakao-text);
+      border-color: #FACC15;
+      box-shadow: 0 2px 8px rgba(254, 229, 0, 0.35);
+    }
+
+    .btn-kakao:hover {
+      background-color: var(--kakao-hover);
+    }
+
+    .btn-blog {
+      background-color: var(--bg-white);
+      color: var(--navy);
+      border: 1.5px solid var(--border-strong);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-blog:hover {
+      background-color: #F0FDF4;
+      border-color: var(--naver-green);
+      color: #027A37;
+    }
+
+    .btn-outline-white {
+      background-color: var(--bg-white);
+      color: var(--navy);
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-outline-white:hover {
+      background-color: var(--bg-surface);
+      border-color: var(--navy);
+    }
+
+    .btn-cred-nav {
+      background-color: var(--bg-white);
+      color: var(--navy);
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-cred-nav:hover {
+      background-color: var(--bg-surface);
+      border-color: var(--navy);
+      color: var(--royal-blue);
+    }
+
+    .btn-royal {
+      background-color: var(--royal-blue);
+      color: #FFFFFF;
+      border-color: var(--royal-blue);
+      box-shadow: 0 6px 16px rgba(22, 65, 148, 0.25);
+    }
+
+    .btn-royal:hover {
+      background-color: var(--royal-blue-hover);
+    }
+
+    .btn-primary {
+      background-color: var(--navy);
+      color: #FFFFFF;
+      border-color: var(--navy);
+      box-shadow: 0 4px 14px rgba(11, 25, 44, 0.18);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--navy-mid);
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border-radius: 11px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-white);
+      color: var(--navy);
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .mobile-drawer {
+      display: none;
+      background: var(--bg-white);
+      border-top: 1px solid var(--border);
+      padding: 16px 20px 24px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .mobile-drawer.open {
+      display: block;
+    }
+
+    .mobile-drawer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .mobile-drawer-links a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 14px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--navy);
+      border-radius: 10px;
+    }
+
+    .mobile-drawer-links a:hover {
+      background: var(--bg-surface);
+    }
+
+    .mobile-drawer-links a.drawer-blog-link {
+      color: #027A37;
+    }
+
+    .mobile-drawer-cta {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    .mobile-drawer-cta a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 12px 10px;
+      border-radius: 12px;
+      font-size: 13.5px;
+      font-weight: 800;
+      text-align: center;
+    }
+
+    .drawer-btn-kakao {
+      background-color: var(--kakao);
+      color: var(--kakao-text);
+      border: 1px solid #FACC15;
+    }
+
+    .drawer-btn-email {
+      background-color: var(--bg-white);
+      color: var(--navy);
+      border: 1.5px solid var(--navy);
+    }
+
+    /* 2. 히어로 섹션 (패턴·점·격자 일절 없는 완전한 단색 #F8FAFC 배경) */
+    .hero {
+      position: relative;
+      padding: 86px 0 84px;
+      background: #F8FAFC;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-inner {
+      position: relative;
+      max-width: 820px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .hero-title {
+      font-size: 44px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.24;
+      color: var(--navy);
+      margin-bottom: 20px;
+      word-break: keep-all;
+    }
+
+    .hero-title span {
+      color: #164194;
+    }
+
+    .hero-desc {
+      font-size: 17px;
+      font-weight: 500;
+      color: var(--text-sub);
+      max-width: 650px;
+      margin: 0 auto;
+      line-height: 1.65;
+      word-break: keep-all;
+    }
+
+    /* 공통 섹션 스타일 */
+    .section {
+      padding: 76px 0;
+    }
+
+    .section-alt {
+      background-color: var(--bg-surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 44px;
+    }
+
+    .section-eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: var(--navy);
+      margin-bottom: 12px;
+      word-break: keep-all;
+    }
+
+    .section-subtitle {
+      font-size: 15.5px;
+      color: var(--text-sub);
+      line-height: 1.65;
+      word-break: keep-all;
+    }
+
+    .section-subtitle strong {
+      color: var(--navy);
+      font-weight: 800;
+    }
+
+    /* 3. 전문 청소 서비스 분야 (PC 4x2 / 모바일 2x4) */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px;
+    }
+
+    .service-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--navy);
+    }
+
+    .service-thumb {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background: #E2E8F0;
+      overflow: hidden;
+    }
+
+    .service-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.35s ease;
+    }
+
+    .service-card:hover .service-thumb img {
+      transform: scale(1.04);
+    }
+
+    .service-fallback {
+      width: 100%;
+      height: 100%;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: #EFF6FF;
+      color: var(--navy);
+      padding: 12px;
+    }
+
+    .service-fallback-badge {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--sky-brand);
+      background: #FFFFFF;
+      padding: 3px 10px;
+      border-radius: 999px;
+      border: 1px solid #BAE6FD;
+    }
+
+    .service-card-body {
+      padding: 18px 14px;
+      background: var(--bg-white);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      flex: 1;
+    }
+
+    .service-card-title {
+      font-size: 17.5px;
+      font-weight: 800;
+      color: var(--navy);
+      letter-spacing: -0.02em;
+    }
+
+    .service-card-hint {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--royal-blue);
+    }
+
+    /* 전문 청소 서비스 분야 하단 공식 블로그 CTA 블록 */
+    .services-blog-cta {
+      margin-top: 34px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      text-align: center;
+    }
+
+    .services-blog-cta .btn-blog {
+      padding: 13px 24px;
+      font-size: 14.5px;
+      border-radius: 14px;
+    }
+
+    .services-blog-caption {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-muted);
+      word-break: keep-all;
+    }
+
+    /* 4. 현장 맞춤 사전 체크리스트 */
+    .checklist-box {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+    }
+
+    .checklist-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 20px 24px;
+      background: var(--bg-stone);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .check-tab-btn {
+      padding: 9px 16px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-white);
+      color: var(--text-sub);
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .check-tab-btn:hover {
+      border-color: var(--navy);
+      color: var(--navy);
+    }
+
+    .check-tab-btn.active {
+      background: var(--navy);
+      color: #FFFFFF;
+      border-color: var(--navy);
+    }
+
+    .checklist-content {
+      padding: 28px 28px 30px;
+    }
+
+    .checklist-content-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 20px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .checklist-active-title {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--navy);
+    }
+
+    .checklist-count-badge {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--royal-blue);
+      background: #EFF6FF;
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+
+    .checklist-items-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .check-item-label {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--bg-surface);
+      cursor: pointer;
+      transition: border-color 0.15s, background-color 0.15s;
+      user-select: none;
+    }
+
+    .check-item-label:hover {
+      border-color: #93C5FD;
+      background: #F0F9FF;
+    }
+
+    .check-item-label input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      margin-top: 2px;
+      accent-color: var(--navy);
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
+    .check-item-text {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--text-main);
+      word-break: keep-all;
+    }
+
+    .checklist-footer-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* 5. 주요 출동 권역 (단일 배너 카드) */
+    .coverage-banner {
+      background: #FFFFFF;
+      border: 1.5px solid #FDE68A;
+      border-radius: var(--radius-lg);
+      padding: 40px 32px;
+      text-align: center;
+      box-shadow: var(--shadow-md);
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .coverage-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--navy);
+      color: #FFFFFF;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .coverage-main-title {
+      font-size: 29px;
+      font-weight: 800;
+      color: var(--navy);
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+      word-break: keep-all;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    .coverage-sub {
+      font-size: 15px;
+      color: var(--text-sub);
+      word-break: keep-all;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* 6. 인허가 및 공식 등록증 (3x2 카드 그리드) */
+    .creds-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .cred-card {
+      position: relative;
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px 24px 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .cred-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--gold-amber);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .cred-ribbon-badge {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-surface);
+      color: var(--text-muted);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 4px;
+      transform: rotate(-7deg);
+      pointer-events: none;
+      letter-spacing: -0.02em;
+    }
+
+    .cred-en-label {
+      display: block;
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--gold-amber);
+      margin-bottom: 6px;
+      padding-right: 84px;
+    }
+
+    .cred-title {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--navy);
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+      padding-right: 76px;
+      word-break: keep-all;
+    }
+
+    .cred-meta-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      margin-bottom: 14px;
+      font-size: 13.5px;
+      color: var(--text-sub);
+    }
+
+    .cred-meta-list li strong {
+      color: var(--navy);
+      font-weight: 800;
+      margin-right: 4px;
+    }
+
+    .cred-desc {
+      font-size: 13px;
+      line-height: 1.58;
+      color: var(--text-muted);
+      word-break: keep-all;
+      margin-bottom: 18px;
+    }
+
+    .cred-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: auto;
+    }
+
+    .cred-red-stamp {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1.5px solid var(--stamp-red);
+      color: var(--stamp-red);
+      background: #FFFDFD;
+      border-radius: 6px;
+      padding: 4px 6px;
+      font-size: 10px;
+      font-weight: 900;
+      line-height: 1.15;
+      text-align: center;
+      letter-spacing: -0.03em;
+    }
+
+    .cred-detail-link {
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--text-main);
+      transition: color 0.15s;
+    }
+
+    .cred-card:hover .cred-detail-link {
+      color: var(--gold);
+    }
+
+    /* 7. 빠른 견적 및 상담 문의 (깔끔한 단일 화이트 카드) */
+    .quote-wrapper {
+      max-width: 900px;
+      margin: 0 auto;
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+    }
+
+    .quote-form-body {
+      padding: 36px 34px;
+    }
+
+    .form-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .form-group.full {
+      grid-column: 1 / -1;
+    }
+
+    .form-label {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--navy);
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-white);
+      font-size: 14.5px;
+      color: var(--text-main);
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--navy);
+      box-shadow: 0 0 0 3px rgba(11, 25, 44, 0.1);
+    }
+
+    textarea.form-control {
+      min-height: 124px;
+      resize: vertical;
+    }
+
+    .quote-submit-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 10px;
+      margin-top: 22px;
+    }
+
+    /* 푸터 (하단 우측 버튼 없음) */
+    .site-footer {
+      background: var(--bg-surface);
+      border-top: 1px solid var(--border);
+      padding: 44px 0 88px;
+      color: var(--text-sub);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .footer-meta {
+      font-size: 13.5px;
+      line-height: 1.75;
+    }
+
+    .footer-blog-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      color: #027A37;
+      font-weight: 800;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .footer-blog-link:hover {
+      color: #015D2A;
+    }
+
+    /* 모달 팝업 */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 1200;
+      background: rgba(11, 25, 44, 0.62);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-dialog {
+      background: var(--bg-white);
+      border-radius: var(--radius-lg);
+      width: 100%;
+      max-width: 580px;
+      max-height: 90vh;
+      overflow-y: auto;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid var(--border);
+    }
+
+    .modal-dialog-wide {
+      max-width: 760px;
+    }
+
+    .modal-header {
+      padding: 20px 24px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      position: sticky;
+      top: 0;
+      background: var(--bg-white);
+      z-index: 5;
+    }
+
+    .modal-title {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--navy);
+    }
+
+    .modal-close {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-surface);
+      color: var(--navy);
+      font-size: 18px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .modal-body {
+      padding: 24px;
+    }
+
+    /* 회사 소개 · 대표 인사말 전용 모달 스타일 */
+    .corp-eyebrow {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold-amber);
+      margin-bottom: 6px;
+    }
+
+    .corp-headline {
+      font-size: 21px;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.38;
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+      word-break: keep-all;
+    }
+
+    .corp-prose {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      font-size: 14.5px;
+      line-height: 1.78;
+      color: var(--text-sub);
+      word-break: keep-all;
+    }
+
+    .corp-prose strong {
+      color: var(--navy);
+      font-weight: 800;
+    }
+
+    .corp-pillar-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .corp-pillar-card {
+      padding: 16px 18px;
+      border-radius: 12px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+    }
+
+    .corp-pillar-badge {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 800;
+      color: var(--royal-blue);
+      background: #EFF6FF;
+      border: 1px solid #DBEAFE;
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+
+    .corp-pillar-card h4 {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 6px;
+      word-break: keep-all;
+    }
+
+    .corp-pillar-card p {
+      font-size: 13px;
+      line-height: 1.62;
+      color: var(--text-sub);
+      word-break: keep-all;
+    }
+
+    .corp-ceo-box {
+      border-top: 3px solid var(--navy);
+      background: var(--bg-surface);
+      border-radius: 14px;
+      padding: 26px 24px;
+      border-left: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .corp-sign-row {
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px dashed var(--border-strong);
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+
+    .corp-sign-sub {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .corp-sign-name {
+      font-size: 16.5px;
+      font-weight: 800;
+      color: var(--navy);
+      letter-spacing: -0.01em;
+    }
+
+    .modal-service-img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 18px;
+      background: var(--bg-stone);
+      display: block;
+    }
+
+    .modal-service-fallback {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 12px;
+      margin-bottom: 18px;
+      background: linear-gradient(135deg, #EFF6FF 0%, #E0F2FE 100%);
+      border: 1px solid #BAE6FD;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      color: var(--navy);
+      padding: 16px;
+      text-align: center;
+    }
+
+    .modal-summary {
+      font-size: 14.5px;
+      color: var(--text-sub);
+      margin-bottom: 16px;
+      line-height: 1.6;
+    }
+
+    /* 세부 시공 항목: 앞쪽 체크 표시 제거 및 한 줄 정렬 */
+    .modal-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .modal-list li {
+      padding: 10px 14px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text-main);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .modal-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    /* 공식 등록증 상세 모달 시트 스타일 */
+    .doc-sheet {
+      border: 1.5px solid var(--border-strong);
+      border-radius: 14px;
+      padding: 24px 20px;
+      background: #FAFBFD;
+      text-align: center;
+    }
+
+    .doc-sheet-sub {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: var(--gold-amber);
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .doc-sheet-title {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 18px;
+    }
+
+    .doc-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      margin-bottom: 16px;
+      background: #FFFFFF;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .doc-table th,
+    .doc-table td {
+      padding: 11px 14px;
+      border: 1px solid var(--border);
+      font-size: 13.5px;
+      line-height: 1.55;
+    }
+
+    .doc-table th {
+      width: 104px;
+      background: var(--bg-stone);
+      color: var(--navy);
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .doc-table td {
+      color: var(--text-main);
+      font-weight: 600;
+      word-break: keep-all;
+    }
+
+    .doc-seal-row {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 12px;
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px dashed var(--border-strong);
+    }
+
+    .doc-seal-text {
+      font-size: 16px;
+      font-weight: 900;
+      color: var(--navy);
+      letter-spacing: 0.04em;
+    }
+
+    .doc-stamp-large {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid var(--stamp-red);
+      color: var(--stamp-red);
+      background: #FFFDFD;
+      border-radius: 8px;
+      padding: 6px 9px;
+      font-size: 12px;
+      font-weight: 900;
+      line-height: 1.2;
+      text-align: center;
+    }
+
+    /* 모바일 하단 플로팅 바 */
+    .mobile-bottom-bar {
+      display: none;
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 950;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid var(--border);
+      padding: 10px 14px;
+      box-shadow: 0 -4px 16px rgba(15, 23, 42, 0.08);
+    }
+
+    .mobile-bottom-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    /* 토스트 알림 */
+    .toast-msg {
+      position: fixed;
+      left: 50%;
+      bottom: 84px;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--navy);
+      color: #FFFFFF;
+      padding: 12px 20px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 700;
+      box-shadow: var(--shadow-lg);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s, transform 0.25s;
+      z-index: 1500;
+      white-space: nowrap;
+    }
+
+    .toast-msg.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* 반응형 레이아웃 */
+    @media (max-width: 1024px) {
+      .desktop-nav {
+        display: none;
+      }
+      .mobile-menu-btn {
+        display: inline-flex;
+      }
+      .creds-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 0 16px;
+      }
+      .header-inner {
+        height: 66px;
+      }
+      .brand-logo-img {
+        height: 40px;
+      }
+      .brand-name {
+        font-size: 18px;
+      }
+      .brand-sub {
+        display: none;
+      }
+      .header-actions .btn-cred-nav {
+        padding: 9px 13px;
+        font-size: 12.5px;
+      }
+      .hero {
+        padding: 54px 0 52px;
+      }
+      .hero-title {
+        font-size: 27px;
+      }
+      .hero-desc {
+        font-size: 14.5px;
+      }
+      .section {
+        padding: 52px 0;
+      }
+      .section-title {
+        font-size: 24px;
+      }
+      /* 모바일 2x4 서비스 카드 그리드 */
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+      .service-card {
+        border-radius: 14px;
+      }
+      .service-card-body {
+        padding: 13px 8px;
+      }
+      .service-card-title {
+        font-size: 15px;
+      }
+      .services-blog-cta {
+        margin-top: 24px;
+      }
+      .services-blog-cta .btn-blog {
+        width: 100%;
+        max-width: 340px;
+        padding: 12px 16px;
+        font-size: 13.5px;
+      }
+      .checklist-tabs {
+        padding: 14px;
+        gap: 6px;
+      }
+      .check-tab-btn {
+        padding: 7px 11px;
+        font-size: 12.5px;
+      }
+      .checklist-items-grid {
+        grid-template-columns: 1fr;
+      }
+      /* 모바일 2x3 인허가 및 공식 등록증 카드 그리드 (2줄 배치) */
+      .creds-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+      }
+      .cred-card {
+        padding: 34px 12px 14px;
+        border-radius: 12px;
+      }
+      .cred-ribbon-badge {
+        top: 10px;
+        right: 10px;
+        font-size: 9px;
+        padding: 2px 6px;
+        transform: rotate(-5deg);
+      }
+      .cred-en-label {
+        font-size: 9px;
+        padding-right: 0;
+        margin-bottom: 4px;
+        line-height: 1.3;
+      }
+      .cred-title {
+        font-size: 14.5px;
+        padding-right: 0;
+        margin-bottom: 10px;
+        line-height: 1.3;
+      }
+      .cred-meta-list {
+        font-size: 11.5px;
+        gap: 3px;
+        margin-bottom: 10px;
+      }
+      .cred-desc {
+        font-size: 11px;
+        line-height: 1.48;
+        margin-bottom: 12px;
+      }
+      .cred-red-stamp {
+        font-size: 9px;
+        padding: 3px 5px;
+      }
+      .cred-detail-link {
+        font-size: 11px;
+      }
+      .quote-form-body {
+        padding: 20px 16px;
+      }
+      .form-grid-2 {
+        grid-template-columns: 1fr;
+      }
+      .corp-headline {
+        font-size: 18px;
+      }
+      .corp-pillar-grid {
+        grid-template-columns: 1fr;
+      }
+      .corp-ceo-box {
+        padding: 20px 16px;
+      }
+      .modal-list li {
+        font-size: 12px;
+        padding: 9px 11px;
+      }
+      .modal-actions {
+        grid-template-columns: 1fr;
+      }
+      .mobile-bottom-bar {
+        display: block;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. 상단 고정 네비게이션 -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand-link" aria-label="GH청소나라 홈">
+        <img src="logo.png" alt="GH청소나라" class="brand-logo-img" width="521" height="184" />
+      </a>
+
+      <nav class="desktop-nav" aria-label="주요 메뉴">
+        <a href="#overview" onclick="openOverviewModal(event)">회사 소개</a>
+        <a href="#ceo" onclick="openCeoModal(event)">대표 인사말</a>
+        <a href="#services">전문 청소 분야</a>
+        <a href="#checklist">사전 체크리스트</a>
+        <a href="#coverage">출동 권역</a>
+        <a href="#quote">견적문의</a>
+        <a href="https://blog.naver.com/dear6335" target="_blank" rel="noopener noreferrer" class="nav-blog-link">
+          <span class="naver-n-badge" aria-hidden="true">N</span>
+          <span>시공 후기(블로그)</span>
+        </a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#credentials" class="btn btn-cred-nav">
+          <span>인허가·등록증</span>
+        </a>
+        <button type="button" id="mobile-menu-toggle" class="mobile-menu-btn" aria-label="전체 메뉴 열기" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- 모바일 드로어 메뉴 -->
+    <div id="mobile-drawer" class="mobile-drawer">
+      <div class="mobile-drawer-links">
+        <a href="#overview" onclick="closeMobileDrawer(); openOverviewModal(event);">회사 소개</a>
+        <a href="#ceo" onclick="closeMobileDrawer(); openCeoModal(event);">대표 인사말</a>
+        <a href="#services" onclick="closeMobileDrawer()">전문 청소 분야</a>
+        <a href="#checklist" onclick="closeMobileDrawer()">사전 체크리스트</a>
+        <a href="#coverage" onclick="closeMobileDrawer()">출동 권역</a>
+        <a href="#credentials" onclick="closeMobileDrawer()">인허가·등록증</a>
+        <a href="#quote" onclick="closeMobileDrawer()">견적문의</a>
+        <a href="https://blog.naver.com/dear6335" target="_blank" rel="noopener noreferrer" onclick="closeMobileDrawer()" class="drawer-blog-link">
+          <span style="display:inline-flex; align-items:center; gap:8px;">
+            <span class="naver-n-badge" aria-hidden="true">N</span>
+            <span>시공 후기(블로그)</span>
+          </span>
+          <span style="font-size:12px; opacity:0.8;">↗</span>
+        </a>
+      </div>
+      <div class="mobile-drawer-cta">
+        <a href="https://pf.kakao.com/_xgxfxmQT" target="_blank" rel="noopener noreferrer" class="drawer-btn-kakao">
+          <span>카카오톡 1:1 상담</span>
+        </a>
+        <a href="#quote" onclick="closeMobileDrawer()" class="drawer-btn-email">
+          <span>이메일 견적문의</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. 히어로 섹션 (문양/격자/점 없는 순수 단색 #F8FAFC 배경) -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <h1 class="hero-title">
+        공간과 시설의 가치를 높이는<br />
+        <span>기업형 위생·특수청소 파트너</span>
+      </h1>
+      <p class="hero-desc">
+        주거 입주부터 상가·사무실, 병원, 공장, 항만·선박, 관공서 용역까지 분야별 전용<br />
+        장비와 숙련된 직영 전문 인력이 책임 시공합니다.
+      </p>
+    </div>
+  </section>
+
+  <!-- 3. 전문 청소 서비스 분야 -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">SPECIALIZED SERVICES</span>
+        <h2 class="section-title">전문 청소 서비스 분야</h2>
+        <p class="section-subtitle">각 분야 카드를 클릭하시면 세부 시공 범위와 맞춤 상담 안내를 확인하실 수 있습니다.</p>
+      </div>
+
+      <div id="services-grid" class="services-grid"></div>
+
+      <!-- 네이버 공식 블로그 시공 사례 바로가기 CTA -->
+      <div class="services-blog-cta">
+        <a href="https://blog.naver.com/dear6335" target="_blank" rel="noopener noreferrer" class="btn btn-blog">
+          <span class="naver-n-badge" aria-hidden="true">N</span>
+          <span>네이버 공식 블로그에서 실제 시공 사례 보기 ↗</span>
+        </a>
+        <p class="services-blog-caption">현장 작업 전·후 사진 및 상세 시공 후기를 확인하실 수 있습니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. 현장 맞춤 사전 체크리스트 -->
+  <section id="checklist" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">PRE-INSPECTION CHECKLIST</span>
+        <h2 class="section-title">현장 맞춤 사전 체크리스트</h2>
+        <p class="section-subtitle">원하시는 작업 항목을 선택하시면 아래 견적 문의 상세 요청사항에 자동으로 반영됩니다.</p>
+      </div>
+
+      <div class="checklist-box">
+        <div id="checklist-tabs" class="checklist-tabs" role="tablist"></div>
+        <div class="checklist-content">
+          <div class="checklist-content-head">
+            <h3 id="checklist-active-title" class="checklist-active-title">입주 청소 사전 체크리스트</h3>
+            <span id="checklist-count-badge" class="checklist-count-badge">0개 선택됨</span>
+          </div>
+          <div id="checklist-items-grid" class="checklist-items-grid"></div>
+          <div class="checklist-footer-bar">
+            <span style="font-size:13.5px; color:var(--text-sub); font-weight:600;">선택하신 항목은 견적 문의란에 즉시 반영할 수 있습니다.</span>
+            <button type="button" id="apply-checklist-btn" class="btn btn-primary">
+              <span>선택 항목 견적서에 반영하기</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. 주요 출동 권역 -->
+  <section id="coverage" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">SERVICE COVERAGE</span>
+        <h2 class="section-title">주요 출동 권역</h2>
+      </div>
+
+      <div class="coverage-banner">
+        <div class="coverage-pill">NATIONWIDE DISPATCH</div>
+        <h3 class="coverage-main-title">전국 전 지역 출장 가능 ( 제주도 포함 )</h3>
+        <p class="coverage-sub">규모·특수 현장에 따라 전문 장비 및 직영 인력이 전국 어디든 신속히 출동합니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. 인허가 및 공식 등록증 -->
+  <section id="credentials" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">OFFICIAL CREDENTIALS &amp; CERTIFICATES</span>
+        <h2 class="section-title">인허가 및 공식 등록증</h2>
+        <p class="section-subtitle">
+          관공서 입찰·수의계약, 항만·선박 보안 출입, 기업·병원 시설관리 계약에 필요한 면허와 <strong>청소대행사 수료증</strong>, 배상책임보험을 완비했습니다. 카드를 클릭하시면 상세 내용을 열람할 수 있습니다.
+        </p>
+      </div>
+
+      <div id="creds-grid" class="creds-grid"></div>
+    </div>
+  </section>
+
+  <!-- 7. 빠른 견적 및 상담 문의 -->
+  <section id="quote" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">QUOTATION &amp; INQUIRY</span>
+        <h2 class="section-title">빠른 견적 및 상담 문의</h2>
+        <p class="section-subtitle">현장 정보를 입력해 주시면 확인 후 신속하게 맞춤 견적을 안내해 드립니다.</p>
+      </div>
+
+      <div class="quote-wrapper">
+        <form id="quote-form" class="quote-form-body">
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="quote-service" class="form-label">청소 분야 선택 *</label>
+              <select id="quote-service" class="form-control" required>
+                <option value="입주 청소">입주 청소</option>
+                <option value="상가·사무실 청소">상가·사무실 청소</option>
+                <option value="병원 청소">병원 청소</option>
+                <option value="공장 청소">공장 청소</option>
+                <option value="선박 청소">선박 청소</option>
+                <option value="바닥 청소">바닥 청소</option>
+                <option value="카페트 청소">카페트 청소</option>
+                <option value="관공서 청소">관공서 청소</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="q-area" class="form-label">현장 지역 및 평수</label>
+              <input type="text" id="q-area" class="form-control" placeholder="예: 인천 송도 / 사무실 약 80평" />
+            </div>
+
+            <div class="form-group">
+              <label for="q-name" class="form-label">업체명 / 담당자명 *</label>
+              <input type="text" id="q-name" class="form-control" placeholder="예: (주)OOO / 홍길동" required />
+            </div>
+
+            <div class="form-group">
+              <label for="q-contact" class="form-label">연락처 *</label>
+              <input type="tel" id="q-contact" class="form-control" placeholder="예: 010-0000-0000" required />
+            </div>
+
+            <div class="form-group full">
+              <label for="quote-message" class="form-label">희망 일정 및 세부 요청사항</label>
+              <textarea id="quote-message" class="form-control" placeholder="희망 작업 일정, 현장 상태 또는 위 체크리스트에서 선택한 항목이 표시됩니다."></textarea>
+            </div>
+          </div>
+
+          <div class="quote-submit-row">
+            <a href="https://pf.kakao.com/_xgxfxmQT" target="_blank" rel="noopener noreferrer" class="btn btn-kakao">카카오톡 1:1 상담 연결</a>
+            <button type="submit" class="btn btn-royal">이메일 견적서 바로 보내기</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 푸터 (하단 우측 버튼 없음) -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-meta">
+        <div style="display:inline-flex; align-items:center; gap:10px; margin-bottom:8px;">
+          <svg width="34" height="34" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="ghHexGrad" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#0A193A" />
+                <stop offset="100%" stop-color="#13316C" />
+              </linearGradient>
+              <linearGradient id="ghGoldRim" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#E59A24" />
+                <stop offset="100%" stop-color="#C97A12" />
+              </linearGradient>
+            </defs>
+            <polygon points="32,3 57,17.5 57,46.5 32,61 7,46.5 7,17.5" fill="url(#ghHexGrad)" stroke="url(#ghGoldRim)" stroke-width="2.6" />
+            <path d="M29 22H19.5C17.5 22 16 23.5 16 25.5V38.5C16 40.5 17.5 42 19.5 42H29V31.5H23.5V35.5H25V38H20V26H29V22Z" fill="#FFFFFF" />
+            <path d="M33 22H37.2V30H43.8V22H48V42H43.8V34H37.2V42H33V22Z" fill="#38BDF8" />
+          </svg>
+          <div style="display:flex; flex-direction:column;">
+            <strong style="color:#0B1324; font-size:17px; font-weight:900; line-height:1.15;">GH청소나라</strong>
+            <span style="color:#5A6B82; font-size:9.5px; font-weight:700; letter-spacing:0.05em;">FACILITY &amp; SPECIAL CLEANING</span>
+          </div>
+        </div><br />
+        <span>
+          사업자등록 · 건물위생관리업 · 항만용역업 · 중소기업·여성기업 인증 | 이메일: dear6335@naver.com |
+          <a href="https://blog.naver.com/dear6335" target="_blank" rel="noopener noreferrer" class="footer-blog-link">네이버 공식 블로그 바로가기 ↗</a>
+        </span><br />
+        <span style="font-size:12.5px; color:var(--text-muted);">© GH청소나라. All Rights Reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 모바일 하단 고정 플로팅 바 -->
+  <div class="mobile-bottom-bar">
+    <div class="mobile-bottom-grid">
+      <a href="#quote" class="btn btn-royal" style="padding:12px 10px; font-size:13.5px;">견적문의</a>
+      <a href="https://pf.kakao.com/_xgxfxmQT" target="_blank" rel="noopener noreferrer" class="btn btn-kakao" style="padding:12px 10px; font-size:13.5px;">1:1 카톡상담</a>
+    </div>
+  </div>
+
+  <!-- 회사 소개 열람 모달 -->
+  <div id="overview-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="overview-modal-title">
+    <div class="modal-dialog modal-dialog-wide">
+      <div class="modal-header">
+        <h3 id="overview-modal-title" class="modal-title">GH청소나라 회사 소개</h3>
+        <button type="button" id="overview-modal-close" class="modal-close" aria-label="닫기">✕</button>
+      </div>
+      <div class="modal-body">
+        <span class="corp-eyebrow">COMPANY OVERVIEW</span>
+        <h4 class="corp-headline">공간의 기능과 가치를 보존하는 종합 건물위생관리 · 특수청소 전문 기업</h4>
+        <div class="corp-prose">
+          <p>
+            <strong>GH청소나라</strong>는 주거 시설의 입주·이사 정밀 클리닝부터 상가·오피스 빌딩, 엄격한 감염·위생 관리가 필수적인 병·의원, 대규모 제조·물류 공장, 보안과 전문성이 요구되는 항만·선박, 그리고 공공기관 및 관공서 청사 관리에 이르기까지 폭넓은 현장 경험을 축적해 온 기업형 위생·특수청소 전문 파트너입니다.
+          </p>
+          <p>
+            단순한 표면 오염 제거에 그치지 않고 건축 마감재의 물성과 공간의 운영 목적, 오염 발생 원인을 과학적으로 진단하여 현장별 최적화된 공정 매뉴얼을 적용합니다. 또한 <strong>대표가 직접 사전 현장 점검부터 작업 공정 총괄, 완료 후 최종 품질 검수까지 전 과정을 관리</strong>함으로써 일관되고 완성도 높은 시공 결과를 구현합니다.
+          </p>
+        </div>
+
+        <div class="corp-pillar-grid">
+          <div class="corp-pillar-card">
+            <span class="corp-pillar-badge">CORE COMPETENCY 01</span>
+            <h4>공식 인허가 및 공공기관 조달·계약 자격 완비</h4>
+            <p>건물위생관리업 영업신고증, 항만용역업 등록증, 청소대행사 수료증을 비롯하여 중소기업 확인서 및 여성기업 확인서를 정식 보유하고 있어 관공서 수의계약 및 나라장터(G2B) 전자입찰, 항만·선박 보안구역 출입 현장에 적법하고 신속하게 대응합니다.</p>
+          </div>
+          <div class="corp-pillar-card">
+            <span class="corp-pillar-badge">CORE COMPETENCY 02</span>
+            <h4>분야별 전용 장비 및 자재 맞춤형 안전 약품 운용</h4>
+            <p>대리석·화강석·데코타일·에폭시 등 바닥재 특성에 따른 전용 박리·연마·왁스 코팅 장비와 산업용 건·습식 집진기, 고온 스팀 살균기 등 공정별 전문 장비를 완비하고 자재 변색과 손상을 방지하는 검증된 안전 세제를 선별 운용합니다.</p>
+          </div>
+          <div class="corp-pillar-card">
+            <span class="corp-pillar-badge">CORE COMPETENCY 03</span>
+            <h4>대표 직접 총괄 기반의 표준화 시공 및 철저한 품질 검수</h4>
+            <p>작업 전 사전 진단을 통해 오염도와 동선을 분석한 뒤 체계적인 구역별·단계별 공정표에 따라 시공하며, 천장형 설비 필터, 창틀 레일, 배관 상부, 틈새 미세 분진 등 사각지대까지 대표 책임 아래 빈틈없이 점검하여 인도합니다.</p>
+          </div>
+          <div class="corp-pillar-card">
+            <span class="corp-pillar-badge">CORE COMPETENCY 04</span>
+            <h4>전국 전 지역 광역 출동 및 유연한 현장 운영 시스템</h4>
+            <p>수도권 및 주요 산업단지·항만 권역은 물론 제주도를 포함한 전국 전 지역 출장 시공 체계를 갖추고 있으며, 고객사의 업무 및 영업 일정에 지장을 주지 않도록 주간·야간·주말 집중 시공과 정기 위생관리 프로그램을 유연하게 지원합니다.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 대표 인사말 열람 모달 -->
+  <div id="ceo-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="ceo-modal-title">
+    <div class="modal-dialog modal-dialog-wide">
+      <div class="modal-header">
+        <h3 id="ceo-modal-title" class="modal-title">GH청소나라 대표 인사말</h3>
+        <button type="button" id="ceo-modal-close" class="modal-close" aria-label="닫기">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="corp-ceo-box">
+          <span class="corp-eyebrow">CEO MESSAGE · 대표 인사말</span>
+          <h4 class="corp-headline">“보이지 않는 곳의 청결까지 기준을 세우며, 공간의 본질적 가치를 높여가겠습니다.”</h4>
+          <div class="corp-prose">
+            <p>
+              안녕하십니까. <strong>GH청소나라</strong>를 찾아주신 고객 여러분과 파트너사 관계자분들께 깊은 감사의 말씀을 드립니다.
+            </p>
+            <p>
+              현대 사회에서 공간의 위생과 환경 관리는 단순한 미관 유지를 넘어, 그곳에서 생활하고 일하는 구성원들의 건강과 안전, 나아가 기업과 기관의 신뢰도를 결정짓는 핵심 요소가 되었습니다. GH청소나라는 주거 공간의 새로운 시작을 여는 입주 청소부터 상가·오피스, 엄격한 위생 기준이 요구되는 의료기관, 산업단지 내 제조·물류 공장, 항만·선박, 그리고 공공기관 및 관공서 시설에 이르기까지 다양한 현장의 특수성을 이해하고 최적화된 위생·특수청소 솔루션을 제공해 왔습니다.
+            </p>
+            <p>
+              현장마다 건축 자재의 특성과 오염의 원인, 운영 환경이 모두 다르기에 획일화된 방식으로는 결코 만족스러운 결과를 낼 수 없습니다. 저는 대표로서 사전 현장 진단부터 공정 설계, 작업 진행, 그리고 최종 검수에 이르는 전 과정을 직접 점검하고 총괄하는 것을 가장 중요한 원칙으로 삼고 있습니다.
+            </p>
+            <p>
+              공간별 소재 손상을 방지하는 전문 장비와 안전성이 검증된 세제를 정밀하게 선별하여 운용하며, 눈에 띄는 표면뿐만 아니라 미세 분진이 쌓이기 쉬운 구석과 설비 영역까지 표준화된 매뉴얼에 따라 빈틈없이 관리합니다. 또한 건물위생관리업과 항만용역업 등 관계 법령이 정한 공식 인허가 자격을 갖추고 현장 안전 수칙을 철저히 준수함으로써, 민간 기업은 물론 국가기관·지자체 계약 현장에 이르기까지 어떠한 환경에서도 흔들림 없는 시공 품질을 구현하고 있습니다.
+            </p>
+            <p>
+              청소는 작업자의 태도와 책임감에서 결과가 갈린다고 믿습니다. 한 번 맺은 인연을 소중히 여기며, 맡겨주신 공간이 가장 쾌적하고 안전한 상태로 유지될 수 있도록 끝까지 책임지는 자세로 보답하겠습니다.
+            </p>
+            <p>
+              앞으로도 끊임없는 현장 연구와 성실한 시공으로, 고객 여러분이 가장 먼저 신뢰하고 찾을 수 있는 든든한 위생·시설관리 파트너가 되겠습니다. 감사합니다.
+            </p>
+          </div>
+          <div class="corp-sign-row">
+            <span class="corp-sign-sub">종합 건물위생관리 · 특수청소 전문 기업</span>
+            <span class="corp-sign-name">GH청소나라 대표 드림</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 서비스 상세 모달 -->
+  <div id="service-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="service-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="service-modal-title" class="modal-title">전문 시공 안내</h3>
+        <button type="button" id="service-modal-close" class="modal-close" aria-label="닫기">✕</button>
+      </div>
+      <div id="service-modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- 공식 인허가·등록증 상세 모달 -->
+  <div id="cert-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="cert-modal-title" class="modal-title">공식 등록증 상세</h3>
+        <button type="button" id="cert-modal-close" class="modal-close" aria-label="닫기">✕</button>
+      </div>
+      <div id="cert-modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- 토스트 알림 -->
+  <div id="toast-msg" class="toast-msg" role="status"></div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      var SERVICES_DATA = [
+        {
+          id: "movein",
+          title: "입주 청소",
+          img: "movein.png",
+          fallbacks: ["햇살 가득한 거실 창문 청소.png", "입주청소.png", "입주 청소.png", "db410cf2.png"],
+          summary: "신축 아파트·오피스텔·빌라 입주 전 전 구역 정밀 세정.",
+          items: [
+            "창틀 레일·유리창·베란다 분진 흡입 및 내부 세정",
+            "주방 후드·상하부장 내부 선반 위·아래 세정",
+            "화장실 벽면 백시멘트 제거",
+            "천장형 에어컨 필터 청소",
+            "신축 현관문 보양지 제거",
+            "인테리어 후 분진 청소 및 가구 보양지 제거"
+          ]
+        },
+        {
+          id: "office",
+          title: "상가·사무실 청소",
+          img: "office.png",
+          fallbacks: ["상가사무실청소.png", "상가,사무실 청소.png", "상가·사무실 청소.png", "d7b57e2f.png"],
+          summary: "오피스·매장·학원·업무시설 정기 및 준공·대청소 관리.",
+          items: [
+            "전용 사무실·회의실 정기 위생 관리 (주 1회)",
+            "탕비실·화장실 위생 세정 및 공간 살균·소독",
+            "사용 중인 상가·사무실 대청소",
+            "준공청소 완료 후 이사 후 부분 청소 (요금 발생)",
+            "천장형 에어컨 필터 탈거 후 청소 (요금 발생)",
+            "데코타일 바닥 왁스 코팅 (2회)",
+            "사전 날짜 협의 후 무료 방문 견적"
+          ]
+        },
+        {
+          id: "hospital",
+          title: "병원 청소",
+          img: "hospital.png",
+          fallbacks: ["병원 청소.png", "병원청소.png", "병원 청소_2.png", "6d7b361a.png", "2bacfca8.jpeg", "565f291b.png"],
+          summary: "병·의원·검진센터·의료시설 맞춤형 위생·방역 관리.",
+          items: [
+            "접수·대기실 및 진료실·처치실 위생 관리",
+            "복도·로비 데코타일 바닥 왁스 코팅 (2회)",
+            "사용 중인 병원 대청소",
+            "인테리어 준공청소 완료 후 이사 후 부분 청소 (요금 발생)",
+            "천장형 에어컨 필터 탈거 후 청소 (요금 발생)",
+            "무료 방문 견적"
+          ]
+        },
+        {
+          id: "factory",
+          title: "공장 청소",
+          img: "factory.png",
+          fallbacks: ["공장 청소.png", "공장청소.png", "공장 청소_2.png", "e7ee1c11.png", "bdf08cbb.jpeg", "d715d0e1.png"],
+          summary: "제조·물류·산업단지 공장 내부 분진 및 바닥 기계 세정.",
+          items: [
+            "공장 내부 바닥 유분·분진 산업용 장비 세정",
+            "상부 배관·구조물·창틀 고소 먼지 제거",
+            "사전 날짜 협의 후 무료 방문 견적"
+          ]
+        },
+        {
+          id: "ship",
+          title: "선박 청소",
+          img: "ship.png",
+          fallbacks: ["선박 청소_2.png", "선박 청소.png", "선박청소.png", "4425e25f.jpeg", "f753844b.png"],
+          summary: "항만용역업 공식 등록 기반 선박 내부·데크 전문 클리닝.",
+          items: [
+            "여객선·상선 선실 내부 바닥 청소 및 가구 청소",
+            "조타실·선원실·복도 가구 및 유리 클리닝",
+            "바닥 청소 및 선실 데크·통로 클리닝",
+            "사전 날짜 협의 후 무료 방문 견적"
+          ]
+        },
+        {
+          id: "floor",
+          title: "바닥 청소",
+          img: "floor.png",
+          fallbacks: ["바닥 청소.png", "바닥청소.png", "바닥 청소_2.png", "9c5d6ea6.jpeg", "5cbcae5a.png"],
+          summary: "데코타일·아스타일·대리석·에폭시 바닥 박리 및 고광택 코팅.",
+          items: [
+            "데코타일·아스타일·에폭시 바닥 박리 및 왁스 코팅",
+            "데코타일 제거 후 본드 제거",
+            "사전 날짜 협의 후 무료 방문 견적"
+          ]
+        },
+        {
+          id: "carpet",
+          title: "카페트 청소",
+          img: "carpet.png",
+          fallbacks: ["카페트 청소_2.png", "카페트 청소.png", "카페트청소.png", "04d1facb.png"],
+          summary: "오피스·호텔·강당·선실 타일·롤 카펫 습식 세정.",
+          items: [
+            "카페트 원상 복구 청소",
+            "사무실·호텔·로비 타일카페트 얼룩·진드기 케어",
+            "사전 날짜 협의 후 무료 방문 견적"
+          ]
+        },
+        {
+          id: "public",
+          title: "관공서 청소",
+          img: "public.png",
+          fallbacks: ["관공서 청소_2.png", "관공서 청소.png", "관공서청소.png", "008ef087.png"],
+          summary: "공공기관·지자체·학교·공기업 대청소 및 정기 관리.",
+          items: [
+            "청사·공공기관·학교 정기 및 대청소 용역",
+            "나라장터(G2B)·수의계약 행정 서류 완비",
+            "사전 날짜 협의 후 무료 방문 견적"
+          ]
+        }
+      ];
+
+      var CHECKLIST_DATA = {
+        movein: [
+          "창틀 레일·유리창·베란다 분진 흡입 및 내부 세정",
+          "주방 후드·상하부장 내부 선반 위·아래 세정",
+          "화장실 벽면 백시멘트 제거",
+          "천장형 에어컨 필터 청소",
+          "신축 현관문 보양지 제거",
+          "인테리어 후 분진 청소 및 가구 보양지 제거"
+        ],
+        office: [
+          "전용 사무실·회의실 정기 위생 관리 (주 1회)",
+          "탕비실·화장실 위생 세정 및 공간 살균·소독",
+          "사용 중인 상가·사무실 대청소",
+          "준공청소 완료 후 이사 후 부분 청소 (요금 발생)",
+          "천장형 에어컨 필터 탈거 후 청소 (요금 발생)",
+          "데코타일 바닥 왁스 코팅 (2회)",
+          "사전 날짜 협의 후 무료 방문 견적"
+        ],
+        hospital: [
+          "접수·대기실 및 진료실·처치실 위생 관리",
+          "복도·로비 데코타일 바닥 왁스 코팅 (2회)",
+          "사용 중인 병원 대청소",
+          "인테리어 준공청소 완료 후 이사 후 부분 청소 (요금 발생)",
+          "천장형 에어컨 필터 탈거 후 청소 (요금 발생)",
+          "무료 방문 견적"
+        ],
+        factory: [
+          "공장 내부 바닥 유분·분진 산업용 장비 세정",
+          "상부 배관·구조물·창틀 고소 먼지 제거",
+          "사전 날짜 협의 후 무료 방문 견적"
+        ],
+        ship: [
+          "여객선·상선 선실 내부 바닥 청소 및 가구 청소",
+          "조타실·선원실·복도 가구 및 유리 클리닝",
+          "사전 날짜 협의 후 무료 방문 견적"
+        ],
+        floor: [
+          "데코타일·아스타일·에폭시 바닥 박리 및 왁스 코팅",
+          "데코타일 제거 후 본드 제거",
+          "사전 날짜 협의 후 무료 방문 견적"
+        ],
+        carpet: [
+          "카페트 원상 복구 청소",
+          "사무실·호텔·로비 타일카페트 얼룩·진드기 케어",
+          "사전 날짜 협의 후 무료 방문 견적"
+        ],
+        public: [
+          "청사·공공기관·학교 정기 및 대청소 용역",
+          "나라장터(G2B)·수의계약 행정 서류 완비",
+          "사전 날짜 협의 후 무료 방문 견적"
+        ]
+      };
+
+      var CREDENTIALS_DATA = [
+        {
+          id: "biz",
+          en: "BUSINESS REGISTRATION",
+          title: "사업자등록증",
+          company: "GH청소나라",
+          issuer: "관할 세무서장",
+          type: "정식 등록 사업자 (전자세금계산서 발행)",
+          desc: "건물위생관리, 입주·상가사무실청소, 병원청소, 공장청소, 선박청소, 바닥청소, 카페트청소, 관공서 용역 전문"
+        },
+        {
+          id: "sanitation",
+          en: "BUILDING SANITATION PERMIT",
+          title: "건물위생관리업 영업신고증",
+          company: "GH청소나라",
+          issuer: "관할 시·군·구청장",
+          type: "공중위생관리법 제3조 정식 신고",
+          desc: "법정 시설·장비 및 위생관리 인력 기준을 충족한 공식 건물위생관리 전문업체"
+        },
+        {
+          id: "port",
+          en: "PORT SERVICE REGISTRATION",
+          title: "항만용역업 등록증",
+          company: "GH청소나라",
+          issuer: "지방해양수산청장",
+          type: "항만운송사업법 정식 등록",
+          desc: "항만 보안구역 출입 및 선박 선실·갑판 위생관리 정식 등록 기업"
+        },
+        {
+          id: "agency_cert",
+          en: "CLEANING AGENCY COMPLETION CERTIFICATE",
+          title: "청소대행사 수료증",
+          company: "GH청소나라",
+          issuer: "전문 위생·건축물관리 교육기관",
+          type: "건축물 위생관리 및 특수청소 전문과정 수료",
+          desc: "자재별 약품 운용, 바닥 코팅·박리 및 안전보건 표준 작업 과정을 정식 수료한 전문 인력 보유"
+        },
+        {
+          id: "sme_woman",
+          en: "SME & WOMEN-OWNED ENTERPRISE",
+          title: "중소기업 · 여성기업 확인서",
+          company: "GH청소나라",
+          issuer: "중소벤처기업부",
+          type: "나라장터(G2B) 공공구매 적격 인증",
+          desc: "국가기관·지자체·공공기관 수의계약 및 입찰 우대 적격 기업 확인"
+        },
+        {
+          id: "insurance",
+          en: "COMMERCIAL LIABILITY INSURANCE",
+          title: "영업배상책임보험 증권",
+          company: "GH청소나라",
+          issuer: "국내 주요 손해보험사",
+          type: "현장 대인·대물 배상책임 가입 완료",
+          desc: "시공 중 발생할 수 있는 예기치 못한 시설물 파손 및 대물·대인 사고 배상 보장"
+        }
+      ];
+
+      var activeChecklistId = SERVICES_DATA[0].id;
+      var checkedMap = {};
+
+      function showToast(message) {
+        var toast = document.getElementById("toast-msg");
+        if (!toast) return;
+        toast.textContent = message;
+        toast.classList.add("show");
+        window.clearTimeout(toast._timer);
+        toast._timer = window.setTimeout(function () {
+          toast.classList.remove("show");
+        }, 2600);
+      }
+
+      function copyTextSafely(text) {
+        var textarea = document.createElement("textarea");
+        textarea.value = text;
+        textarea.style.position = "fixed";
+        textarea.style.left = "-9999px";
+        document.body.appendChild(textarea);
+        textarea.select();
+        try {
+          document.execCommand("copy");
+        } catch (err) {
+          // 무시
+        }
+        document.body.removeChild(textarea);
+      }
+
+      function buildCandidateUrls(serviceObj) {
+        if (!serviceObj) return [];
+        var rawList = (serviceObj.fallbacks || []).slice();
+        var candidates = [];
+        var seen = {};
+
+        function addUnique(url) {
+          if (!url || seen[url]) return;
+          seen[url] = true;
+          candidates.push(url);
+        }
+
+        for (var i = 0; i < rawList.length; i++) {
+          var name = rawList[i];
+          var nfc = name.normalize ? name.normalize("NFC") : name;
+          var nfd = name.normalize ? name.normalize("NFD") : name;
+          addUnique(nfc);
+          addUnique(encodeURI(nfc));
+          addUnique("./" + nfc);
+          addUnique("./" + encodeURI(nfc));
+          if (nfd !== nfc) {
+            addUnique(nfd);
+            addUnique(encodeURI(nfd));
+            addUnique("./" + nfd);
+            addUnique("./" + encodeURI(nfd));
+          }
+        }
+        return candidates;
+      }
+
+      window.handleServiceImgError = function (imgEl) {
+        if (!imgEl) return;
+        var serviceId = imgEl.getAttribute("data-service-id");
+        var target = null;
+        for (var i = 0; i < SERVICES_DATA.length; i++) {
+          if (SERVICES_DATA[i].id === serviceId) {
+            target = SERVICES_DATA[i];
+            break;
+          }
+        }
+        var candidates = buildCandidateUrls(target);
+        var idx = parseInt(imgEl.getAttribute("data-fallback-idx") || "0", 10);
+
+        if (idx < candidates.length) {
+          imgEl.setAttribute("data-fallback-idx", String(idx + 1));
+          imgEl.src = candidates[idx];
+        } else {
+          imgEl.onerror = null;
+          imgEl.style.display = "none";
+          if (imgEl.nextElementSibling) {
+            imgEl.nextElementSibling.style.display = "flex";
+          }
+        }
+      };
+
+      function renderServicesGrid() {
+        var grid = document.getElementById("services-grid");
+        if (!grid) return;
+        var html = "";
+        for (var i = 0; i < SERVICES_DATA.length; i++) {
+          var s = SERVICES_DATA[i];
+          html +=
+            '<article class="service-card" data-service-id="' + s.id + '" tabindex="0" role="button" aria-label="' + s.title + ' 상세 안내 보기">' +
+              '<div class="service-thumb">' +
+                '<img src="' + s.img + '" data-service-id="' + s.id + '" data-fallback-idx="0" alt="GH청소나라 ' + s.title + ' 현장" decoding="async" onerror="window.handleServiceImgError(this);" />' +
+                '<div class="service-fallback">' +
+                  '<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#164194" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg>' +
+                  '<span class="service-fallback-badge">GH청소나라 직영 시공</span>' +
+                  '<strong style="font-size:15px;">' + s.title + '</strong>' +
+                '</div>' +
+              '</div>' +
+              '<div class="service-card-body">' +
+                '<h3 class="service-card-title">' + s.title + '</h3>' +
+                '<span class="service-card-hint">세부 안내 보기 ›</span>' +
+              '</div>' +
+            '</article>';
+        }
+        grid.innerHTML = html;
+
+        var cards = grid.querySelectorAll(".service-card");
+        for (var j = 0; j < cards.length; j++) {
+          cards[j].addEventListener("click", function () {
+            openServiceModal(this.getAttribute("data-service-id"));
+          });
+          cards[j].addEventListener("keydown", function (e) {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              openServiceModal(this.getAttribute("data-service-id"));
+            }
+          });
+        }
+      }
+
+      function renderChecklist() {
+        var tabsEl = document.getElementById("checklist-tabs");
+        var itemsEl = document.getElementById("checklist-items-grid");
+        var titleEl = document.getElementById("checklist-active-title");
+        var countEl = document.getElementById("checklist-count-badge");
+        if (!tabsEl || !itemsEl || !titleEl || !countEl) return;
+
+        var tabsHtml = "";
+        var currentService = SERVICES_DATA[0];
+        for (var i = 0; i < SERVICES_DATA.length; i++) {
+          var s = SERVICES_DATA[i];
+          var isActive = s.id === activeChecklistId;
+          if (isActive) currentService = s;
+          tabsHtml +=
+            '<button type="button" class="check-tab-btn' + (isActive ? ' active' : '') + '" data-tab-id="' + s.id + '">' +
+              s.title +
+            '</button>';
+        }
+        tabsEl.innerHTML = tabsHtml;
+
+        var tabBtns = tabsEl.querySelectorAll(".check-tab-btn");
+        for (var j = 0; j < tabBtns.length; j++) {
+          tabBtns[j].addEventListener("click", function () {
+            activeChecklistId = this.getAttribute("data-tab-id");
+            renderChecklist();
+          });
+        }
+
+        titleEl.textContent = currentService.title + " 사전 체크리스트";
+        if (!checkedMap[currentService.id]) {
+          checkedMap[currentService.id] = {};
+        }
+
+        var listItems = CHECKLIST_DATA[currentService.id] || [];
+        var selectedCount = 0;
+        var itemsHtml = "";
+        for (var k = 0; k < listItems.length; k++) {
+          var itemText = listItems[k];
+          var isChecked = Boolean(checkedMap[currentService.id][k]);
+          if (isChecked) selectedCount++;
+          itemsHtml +=
+            '<label class="check-item-label">' +
+              '<input type="checkbox" data-item-idx="' + k + '"' + (isChecked ? ' checked' : '') + ' />' +
+              '<span class="check-item-text">' + itemText + '</span>' +
+            '</label>';
+        }
+        itemsEl.innerHTML = itemsHtml;
+        countEl.textContent = selectedCount + "개 선택됨";
+
+        var checkboxes = itemsEl.querySelectorAll('input[type="checkbox"]');
+        for (var m = 0; m < checkboxes.length; m++) {
+          checkboxes[m].addEventListener("change", function () {
+            var idx = this.getAttribute("data-item-idx");
+            checkedMap[currentService.id][idx] = this.checked;
+            var cnt = 0;
+            var keys = Object.keys(checkedMap[currentService.id]);
+            for (var x = 0; x < keys.length; x++) {
+              if (checkedMap[currentService.id][keys[x]]) cnt++;
+            }
+            countEl.textContent = cnt + "개 선택됨";
+          });
+        }
+      }
+
+      function renderCredentials() {
+        var grid = document.getElementById("creds-grid");
+        if (!grid) return;
+        var html = "";
+        for (var i = 0; i < CREDENTIALS_DATA.length; i++) {
+          var c = CREDENTIALS_DATA[i];
+          html +=
+            '<article class="cred-card" data-cred-id="' + c.id + '" role="button" tabindex="0" aria-label="' + c.title + ' 상세 열람">' +
+              '<span class="cred-ribbon-badge">홈페이지 게시용</span>' +
+              '<div>' +
+                '<span class="cred-en-label">' + c.en + '</span>' +
+                '<h3 class="cred-title">' + c.title + '</h3>' +
+                '<ul class="cred-meta-list">' +
+                  '<li><strong>상호명:</strong>' + c.company + '</li>' +
+                  '<li><strong>발급기관:</strong>' + c.issuer + '</li>' +
+                  '<li><strong>증빙구분:</strong>' + c.type + '</li>' +
+                '</ul>' +
+                '<p class="cred-desc">' + c.desc + '</p>' +
+              '</div>' +
+              '<div class="cred-footer">' +
+                '<span class="cred-red-stamp">GH청소<br />나라직인</span>' +
+                '<span class="cred-detail-link">서류 상세 열람 →</span>' +
+              '</div>' +
+            '</article>';
+        }
+        grid.innerHTML = html;
+
+        var cards = grid.querySelectorAll(".cred-card");
+        for (var j = 0; j < cards.length; j++) {
+          cards[j].addEventListener("click", function () {
+            openCertModal(this.getAttribute("data-cred-id"));
+          });
+          cards[j].addEventListener("keydown", function (e) {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              openCertModal(this.getAttribute("data-cred-id"));
+            }
+          });
+        }
+      }
+
+      function openServiceModal(serviceId) {
+        var target = null;
+        for (var i = 0; i < SERVICES_DATA.length; i++) {
+          if (SERVICES_DATA[i].id === serviceId) {
+            target = SERVICES_DATA[i];
+            break;
+          }
+        }
+        if (!target) return;
+
+        var modal = document.getElementById("service-modal");
+        var titleEl = document.getElementById("service-modal-title");
+        var bodyEl = document.getElementById("service-modal-body");
+        if (!modal || !titleEl || !bodyEl) return;
+
+        titleEl.textContent = target.title + " 전문 시공 안내";
+        var listHtml = "";
+        for (var j = 0; j < target.items.length; j++) {
+          listHtml += '<li title="' + target.items[j] + '">' + target.items[j] + '</li>';
+        }
+
+        bodyEl.innerHTML =
+          '<img src="' + target.img + '" data-service-id="' + target.id + '" data-fallback-idx="0" alt="GH청소나라 ' + target.title + ' 현장" class="modal-service-img" decoding="async" onerror="window.handleServiceImgError(this);" />' +
+          '<div class="modal-service-fallback">' +
+            '<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#164194" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg>' +
+            '<span class="service-fallback-badge">GH청소나라 직영 책임 시공</span>' +
+            '<strong style="font-size:17px;">' + target.title + '</strong>' +
+          '</div>' +
+          '<p class="modal-summary">' + target.summary + '</p>' +
+          '<ul class="modal-list">' + listHtml + '</ul>' +
+          '<div class="modal-actions">' +
+            '<a href="https://pf.kakao.com/_xgxfxmQT" target="_blank" rel="noopener noreferrer" class="btn btn-kakao">카카오톡 1:1 상담</a>' +
+            '<button type="button" id="modal-select-quote-btn" class="btn btn-royal">이메일 견적문의</button>' +
+          '</div>';
+
+        modal.classList.add("open");
+
+        var quoteBtn = document.getElementById("modal-select-quote-btn");
+        if (quoteBtn) {
+          quoteBtn.addEventListener("click", function () {
+            closeAllModals();
+            var selectEl = document.getElementById("quote-service");
+            if (selectEl) {
+              selectEl.value = target.title;
+            }
+            var quoteSec = document.getElementById("quote");
+            if (quoteSec) {
+              quoteSec.scrollIntoView({ behavior: "smooth" });
+            }
+          });
+        }
+      }
+
+      function openCertModal(credId) {
+        var target = null;
+        for (var i = 0; i < CREDENTIALS_DATA.length; i++) {
+          if (CREDENTIALS_DATA[i].id === credId) {
+            target = CREDENTIALS_DATA[i];
+            break;
+          }
+        }
+        if (!target) return;
+
+        var modal = document.getElementById("cert-modal");
+        var titleEl = document.getElementById("cert-modal-title");
+        var bodyEl = document.getElementById("cert-modal-body");
+        if (!modal || !titleEl || !bodyEl) return;
+
+        titleEl.textContent = target.title;
+        bodyEl.innerHTML =
+          '<div class="doc-sheet">' +
+            '<div style="display:inline-flex; align-items:center; justify-content:center; gap:8px; margin-bottom:10px;">' +
+              '<svg width="26" height="26" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
+                '<polygon points="32,3 57,17.5 57,46.5 32,61 7,46.5 7,17.5" fill="url(#ghHexGrad)" stroke="url(#ghGoldRim)" stroke-width="2.6" />' +
+                '<path d="M29 22H19.5C17.5 22 16 23.5 16 25.5V38.5C16 40.5 17.5 42 19.5 42H29V31.5H23.5V35.5H25V38H20V26H29V22Z" fill="#FFFFFF" />' +
+                '<path d="M33 22H37.2V30H43.8V22H48V42H43.8V34H37.2V42H33V22Z" fill="#38BDF8" />' +
+              '</svg>' +
+              '<span style="font-size:13px; font-weight:900; color:#0B1324;">GH청소나라</span>' +
+            '</div>' +
+            '<div class="doc-sheet-sub">' + target.en + '</div>' +
+            '<div class="doc-sheet-title">' + target.title + '</div>' +
+            '<table class="doc-table">' +
+              '<tbody>' +
+                '<tr><th>상호명</th><td>' + target.company + '</td></tr>' +
+                '<tr><th>발급기관</th><td>' + target.issuer + '</td></tr>' +
+                '<tr><th>증빙구분</th><td>' + target.type + '</td></tr>' +
+                '<tr><th>세부내용</th><td>' + target.desc + '</td></tr>' +
+              '</tbody>' +
+            '</table>' +
+            '<p style="font-size:13px; color:var(--text-sub); margin-bottom:8px;">관공서·기업 계약 및 입찰 제출용 사본은 견적 문의 시 즉시 발송해 드립니다.</p>' +
+            '<div class="doc-seal-row">' +
+              '<span class="doc-seal-text">GH청소나라</span>' +
+              '<span class="doc-stamp-large">GH청소<br />나라직인</span>' +
+            '</div>' +
+          '</div>';
+
+        modal.classList.add("open");
+      }
+
+      function closeAllModals() {
+        var sModal = document.getElementById("service-modal");
+        var cModal = document.getElementById("cert-modal");
+        var oModal = document.getElementById("overview-modal");
+        var ceoModal = document.getElementById("ceo-modal");
+        if (sModal) sModal.classList.remove("open");
+        if (cModal) cModal.classList.remove("open");
+        if (oModal) oModal.classList.remove("open");
+        if (ceoModal) ceoModal.classList.remove("open");
+      }
+
+      window.openOverviewModal = function (e) {
+        if (e) e.preventDefault();
+        closeAllModals();
+        var modal = document.getElementById("overview-modal");
+        if (!modal) return;
+        modal.classList.add("open");
+        var dialog = modal.querySelector(".modal-dialog");
+        if (dialog) dialog.scrollTop = 0;
+      };
+
+      window.openCeoModal = function (e) {
+        if (e) e.preventDefault();
+        closeAllModals();
+        var modal = document.getElementById("ceo-modal");
+        if (!modal) return;
+        modal.classList.add("open");
+        var dialog = modal.querySelector(".modal-dialog");
+        if (dialog) dialog.scrollTop = 0;
+      };
+
+      window.closeMobileDrawer = function () {
+        var drawer = document.getElementById("mobile-drawer");
+        var toggleBtn = document.getElementById("mobile-menu-toggle");
+        if (drawer) drawer.classList.remove("open");
+        if (toggleBtn) toggleBtn.setAttribute("aria-expanded", "false");
+      };
+
+      function buildQuoteSummaryText() {
+        var serviceVal = (document.getElementById("quote-service") || {}).value || "-";
+        var areaVal = ((document.getElementById("q-area") || {}).value || "").trim() || "-";
+        var nameVal = ((document.getElementById("q-name") || {}).value || "").trim() || "-";
+        var contactVal = ((document.getElementById("q-contact") || {}).value || "").trim() || "-";
+        var messageVal = ((document.getElementById("quote-message") || {}).value || "").trim() || "-";
+
+        return (
+          "■ GH청소나라 견적 문의서\n" +
+          "1. 청소 분야: " + serviceVal + "\n" +
+          "2. 현장 지역 및 평수: " + areaVal + "\n" +
+          "3. 업체명 / 담당자명: " + nameVal + "\n" +
+          "4. 연락처: " + contactVal + "\n" +
+          "5. 희망 일정 및 세부 요청사항:\n" + messageVal
+        );
+      }
+
+      function initEvents() {
+        var toggleBtn = document.getElementById("mobile-menu-toggle");
+        var drawer = document.getElementById("mobile-drawer");
+        if (toggleBtn && drawer) {
+          toggleBtn.addEventListener("click", function () {
+            var isOpen = drawer.classList.toggle("open");
+            toggleBtn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+          });
+        }
+
+        var sClose = document.getElementById("service-modal-close");
+        var cClose = document.getElementById("cert-modal-close");
+        var oClose = document.getElementById("overview-modal-close");
+        var ceoClose = document.getElementById("ceo-modal-close");
+        var sBackdrop = document.getElementById("service-modal");
+        var cBackdrop = document.getElementById("cert-modal");
+        var oBackdrop = document.getElementById("overview-modal");
+        var ceoBackdrop = document.getElementById("ceo-modal");
+
+        if (sClose) sClose.addEventListener("click", closeAllModals);
+        if (cClose) cClose.addEventListener("click", closeAllModals);
+        if (oClose) oClose.addEventListener("click", closeAllModals);
+        if (ceoClose) ceoClose.addEventListener("click", closeAllModals);
+        if (sBackdrop) {
+          sBackdrop.addEventListener("click", function (e) {
+            if (e.target === sBackdrop) closeAllModals();
+          });
+        }
+        if (cBackdrop) {
+          cBackdrop.addEventListener("click", function (e) {
+            if (e.target === cBackdrop) closeAllModals();
+          });
+        }
+        if (oBackdrop) {
+          oBackdrop.addEventListener("click", function (e) {
+            if (e.target === oBackdrop) closeAllModals();
+          });
+        }
+        if (ceoBackdrop) {
+          ceoBackdrop.addEventListener("click", function (e) {
+            if (e.target === ceoBackdrop) closeAllModals();
+          });
+        }
+
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape") {
+            closeAllModals();
+            window.closeMobileDrawer();
+          }
+        });
+
+        var applyBtn = document.getElementById("apply-checklist-btn");
+        if (applyBtn) {
+          applyBtn.addEventListener("click", function () {
+            var currentService = SERVICES_DATA[0];
+            for (var i = 0; i < SERVICES_DATA.length; i++) {
+              if (SERVICES_DATA[i].id === activeChecklistId) {
+                currentService = SERVICES_DATA[i];
+                break;
+              }
+            }
+            var listItems = CHECKLIST_DATA[currentService.id] || [];
+            var selected = [];
+            var map = checkedMap[currentService.id] || {};
+            for (var j = 0; j < listItems.length; j++) {
+              if (map[j]) selected.push("- " + listItems[j]);
+            }
+            if (selected.length === 0) {
+              showToast("체크리스트에서 원하시는 항목을 먼저 선택해 주세요.");
+              return;
+            }
+            var selectEl = document.getElementById("quote-service");
+            var msgEl = document.getElementById("quote-message");
+            if (selectEl) selectEl.value = currentService.title;
+            if (msgEl) {
+              msgEl.value = "[" + currentService.title + " 희망 항목]\n" + selected.join("\n");
+            }
+            showToast("선택하신 " + selected.length + "개 항목이 견적서에 반영되었습니다.");
+            var quoteSec = document.getElementById("quote");
+            if (quoteSec) quoteSec.scrollIntoView({ behavior: "smooth" });
+          });
+        }
+
+        var quoteForm = document.getElementById("quote-form");
+        if (quoteForm) {
+          quoteForm.addEventListener("submit", function (e) {
+            e.preventDefault();
+            var serviceVal = (document.getElementById("quote-service") || {}).value || "-";
+            var nameVal = ((document.getElementById("q-name") || {}).value || "").trim();
+            var contactVal = ((document.getElementById("q-contact") || {}).value || "").trim();
+
+            if (!nameVal || !contactVal) {
+              showToast("업체명/담당자명과 연락처를 입력해 주세요.");
+              return;
+            }
+
+            var formattedBody = buildQuoteSummaryText();
+            copyTextSafely(formattedBody);
+            var subject = encodeURIComponent("[GH청소나라 견적문의] " + serviceVal + " - " + nameVal);
+            var body = encodeURIComponent(formattedBody);
+            window.location.href = "mailto:dear6335@naver.com?subject=" + subject + "&body=" + body;
+            showToast("이메일 작성 창을 실행하고 견적 내용을 클립보드에 복사했습니다.");
+          });
+        }
+      }
+
+      renderServicesGrid();
+      renderChecklist();
+      renderCredentials();
+      initEvents();
+    })();
+  </script>
+</body>
+</html>

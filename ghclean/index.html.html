@@ -203,6 +203,7 @@
       border-radius: 12px;
       font-size: 14px;
       font-weight: 800;
+      line-height: 1.35;
       cursor: pointer;
       border: 1px solid transparent;
       transition: transform 0.15s, box-shadow 0.2s, background-color 0.2s, border-color 0.2s;
@@ -409,6 +410,7 @@
     /* 공통 섹션 스타일 */
     .section {
       padding: 76px 0;
+      scroll-margin-top: 76px;
     }
 
     .section-alt {
@@ -569,128 +571,6 @@
       font-weight: 500;
       color: var(--text-muted);
       word-break: keep-all;
-    }
-
-    /* 4. 현장 맞춤 사전 체크리스트 */
-    .checklist-box {
-      background: var(--bg-white);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      box-shadow: var(--shadow-md);
-      overflow: hidden;
-    }
-
-    .checklist-tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      padding: 20px 24px;
-      background: var(--bg-stone);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .check-tab-btn {
-      padding: 9px 16px;
-      border-radius: 10px;
-      border: 1px solid var(--border-strong);
-      background: var(--bg-white);
-      color: var(--text-sub);
-      font-size: 13.5px;
-      font-weight: 700;
-      cursor: pointer;
-      transition: all 0.15s;
-    }
-
-    .check-tab-btn:hover {
-      border-color: var(--navy);
-      color: var(--navy);
-    }
-
-    .check-tab-btn.active {
-      background: var(--navy);
-      color: #FFFFFF;
-      border-color: var(--navy);
-    }
-
-    .checklist-content {
-      padding: 28px 28px 30px;
-    }
-
-    .checklist-content-head {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 20px;
-      padding-bottom: 14px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .checklist-active-title {
-      font-size: 19px;
-      font-weight: 800;
-      color: var(--navy);
-    }
-
-    .checklist-count-badge {
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--royal-blue);
-      background: #EFF6FF;
-      padding: 5px 12px;
-      border-radius: 999px;
-    }
-
-    .checklist-items-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
-      margin-bottom: 24px;
-    }
-
-    .check-item-label {
-      display: flex;
-      align-items: flex-start;
-      gap: 12px;
-      padding: 14px 16px;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      background: var(--bg-surface);
-      cursor: pointer;
-      transition: border-color 0.15s, background-color 0.15s;
-      user-select: none;
-    }
-
-    .check-item-label:hover {
-      border-color: #93C5FD;
-      background: #F0F9FF;
-    }
-
-    .check-item-label input[type="checkbox"] {
-      width: 18px;
-      height: 18px;
-      margin-top: 2px;
-      accent-color: var(--navy);
-      flex-shrink: 0;
-      cursor: pointer;
-    }
-
-    .check-item-text {
-      font-size: 14.5px;
-      font-weight: 600;
-      color: var(--text-main);
-      word-break: keep-all;
-    }
-
-    .checklist-footer-bar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding-top: 18px;
-      border-top: 1px solid var(--border);
     }
 
     /* 5. 주요 출동 권역 (단일 배너 카드) */
@@ -859,14 +739,14 @@
       color: var(--gold);
     }
 
-    /* 7. 빠른 견적 및 상담 문의 (깔끔한 단일 화이트 카드) */
+    /* 4. 빠른 견적 및 상담 문의 (깔끔한 단일 화이트 카드) */
     .quote-wrapper {
       max-width: 900px;
       margin: 0 auto;
       background: var(--bg-white);
       border: 1px solid var(--border);
       border-radius: var(--radius-lg);
-      box-shadow: var(--shadow-lg);
+      box-shadow: var(--shadow-md);
       overflow: hidden;
     }
 
@@ -930,10 +810,14 @@
 
     /* 푸터 (하단 우측 버튼 없음) */
     .site-footer {
-      background: var(--bg-surface);
+      background: var(--bg-white);
       border-top: 1px solid var(--border);
-      padding: 44px 0 88px;
+      padding: 44px 0 56px;
       color: var(--text-sub);
+    }
+
+    .section-alt + .site-footer {
+      border-top: none;
     }
 
     .footer-inner {
@@ -1381,9 +1265,16 @@
       }
       .section {
         padding: 52px 0;
+        scroll-margin-top: 66px;
+      }
+      .section-header {
+        margin-bottom: 30px;
       }
       .section-title {
         font-size: 24px;
+      }
+      .section-subtitle {
+        font-size: 14px;
       }
       /* 모바일 2x4 서비스 카드 그리드 */
       .services-grid {
@@ -1408,16 +1299,14 @@
         padding: 12px 16px;
         font-size: 13.5px;
       }
-      .checklist-tabs {
-        padding: 14px;
-        gap: 6px;
+      .coverage-banner {
+        padding: 28px 20px;
       }
-      .check-tab-btn {
-        padding: 7px 11px;
-        font-size: 12.5px;
+      .coverage-main-title {
+        font-size: 21px;
       }
-      .checklist-items-grid {
-        grid-template-columns: 1fr;
+      .coverage-sub {
+        font-size: 13.5px;
       }
       /* 모바일 2x3 인허가 및 공식 등록증 카드 그리드 (2줄 배치) */
       .creds-grid {
@@ -1465,10 +1354,24 @@
         font-size: 11px;
       }
       .quote-form-body {
-        padding: 20px 16px;
+        padding: 22px 18px;
       }
       .form-grid-2 {
         grid-template-columns: 1fr;
+        gap: 14px;
+        margin-bottom: 14px;
+      }
+      .quote-submit-row {
+        flex-direction: column;
+        align-items: stretch;
+        margin-top: 18px;
+      }
+      .quote-submit-row .btn {
+        width: 100%;
+        padding: 13px 16px;
+      }
+      .site-footer {
+        padding: 36px 0 92px;
       }
       .corp-headline {
         font-size: 18px;
@@ -1505,9 +1408,8 @@
         <a href="#overview" onclick="openOverviewModal(event)">회사 소개</a>
         <a href="#ceo" onclick="openCeoModal(event)">대표 인사말</a>
         <a href="#services">전문 청소 분야</a>
-        <a href="#checklist">사전 체크리스트</a>
-        <a href="#coverage">출동 권역</a>
         <a href="#quote">견적문의</a>
+        <a href="#coverage">출동 권역</a>
         <a href="https://blog.naver.com/dear6335" target="_blank" rel="noopener noreferrer" class="nav-blog-link">
           <span class="naver-n-badge" aria-hidden="true">N</span>
           <span>시공 후기(블로그)</span>
@@ -1530,10 +1432,9 @@
         <a href="#overview" onclick="closeMobileDrawer(); openOverviewModal(event);">회사 소개</a>
         <a href="#ceo" onclick="closeMobileDrawer(); openCeoModal(event);">대표 인사말</a>
         <a href="#services" onclick="closeMobileDrawer()">전문 청소 분야</a>
-        <a href="#checklist" onclick="closeMobileDrawer()">사전 체크리스트</a>
+        <a href="#quote" onclick="closeMobileDrawer()">견적문의</a>
         <a href="#coverage" onclick="closeMobileDrawer()">출동 권역</a>
         <a href="#credentials" onclick="closeMobileDrawer()">인허가·등록증</a>
-        <a href="#quote" onclick="closeMobileDrawer()">견적문의</a>
         <a href="https://blog.naver.com/dear6335" target="_blank" rel="noopener noreferrer" onclick="closeMobileDrawer()" class="drawer-blog-link">
           <span style="display:inline-flex; align-items:center; gap:8px;">
             <span class="naver-n-badge" aria-hidden="true">N</span>
@@ -1589,67 +1490,8 @@
     </div>
   </section>
 
-  <!-- 4. 현장 맞춤 사전 체크리스트 -->
-  <section id="checklist" class="section section-alt">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-eyebrow">PRE-INSPECTION CHECKLIST</span>
-        <h2 class="section-title">현장 맞춤 사전 체크리스트</h2>
-        <p class="section-subtitle">원하시는 작업 항목을 선택하시면 아래 견적 문의 상세 요청사항에 자동으로 반영됩니다.</p>
-      </div>
-
-      <div class="checklist-box">
-        <div id="checklist-tabs" class="checklist-tabs" role="tablist"></div>
-        <div class="checklist-content">
-          <div class="checklist-content-head">
-            <h3 id="checklist-active-title" class="checklist-active-title">입주 청소 사전 체크리스트</h3>
-            <span id="checklist-count-badge" class="checklist-count-badge">0개 선택됨</span>
-          </div>
-          <div id="checklist-items-grid" class="checklist-items-grid"></div>
-          <div class="checklist-footer-bar">
-            <span style="font-size:13.5px; color:var(--text-sub); font-weight:600;">선택하신 항목은 견적 문의란에 즉시 반영할 수 있습니다.</span>
-            <button type="button" id="apply-checklist-btn" class="btn btn-primary">
-              <span>선택 항목 견적서에 반영하기</span>
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 5. 주요 출동 권역 -->
-  <section id="coverage" class="section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-eyebrow">SERVICE COVERAGE</span>
-        <h2 class="section-title">주요 출동 권역</h2>
-      </div>
-
-      <div class="coverage-banner">
-        <div class="coverage-pill">NATIONWIDE DISPATCH</div>
-        <h3 class="coverage-main-title">전국 전 지역 출장 가능 ( 제주도 포함 )</h3>
-        <p class="coverage-sub">규모·특수 현장에 따라 전문 장비 및 직영 인력이 전국 어디든 신속히 출동합니다.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- 6. 인허가 및 공식 등록증 -->
-  <section id="credentials" class="section section-alt">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-eyebrow">OFFICIAL CREDENTIALS &amp; CERTIFICATES</span>
-        <h2 class="section-title">인허가 및 공식 등록증</h2>
-        <p class="section-subtitle">
-          관공서 입찰·수의계약, 항만·선박 보안 출입, 기업·병원 시설관리 계약에 필요한 면허와 <strong>청소대행사 수료증</strong>, 배상책임보험을 완비했습니다. 카드를 클릭하시면 상세 내용을 열람할 수 있습니다.
-        </p>
-      </div>
-
-      <div id="creds-grid" class="creds-grid"></div>
-    </div>
-  </section>
-
-  <!-- 7. 빠른 견적 및 상담 문의 -->
-  <section id="quote" class="section">
+  <!-- 4. 빠른 견적 및 상담 문의 -->
+  <section id="quote" class="section section-alt">
     <div class="container">
       <div class="section-header">
         <span class="section-eyebrow">QUOTATION &amp; INQUIRY</span>
@@ -1691,7 +1533,7 @@
 
             <div class="form-group full">
               <label for="quote-message" class="form-label">희망 일정 및 세부 요청사항</label>
-              <textarea id="quote-message" class="form-control" placeholder="희망 작업 일정, 현장 상태 또는 위 체크리스트에서 선택한 항목이 표시됩니다."></textarea>
+              <textarea id="quote-message" class="form-control" placeholder="희망 작업 일정, 현장 상태 및 세부 요청사항을 자유롭게 입력해 주세요."></textarea>
             </div>
           </div>
 
@@ -1701,6 +1543,37 @@
           </div>
         </form>
       </div>
+    </div>
+  </section>
+
+  <!-- 5. 주요 출동 권역 -->
+  <section id="coverage" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">SERVICE COVERAGE</span>
+        <h2 class="section-title">주요 출동 권역</h2>
+      </div>
+
+      <div class="coverage-banner">
+        <div class="coverage-pill">NATIONWIDE DISPATCH</div>
+        <h3 class="coverage-main-title">전국 전 지역 출장 가능 ( 제주도 포함 )</h3>
+        <p class="coverage-sub">규모·특수 현장에 따라 전문 장비 및 직영 인력이 전국 어디든 신속히 출동합니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. 인허가 및 공식 등록증 -->
+  <section id="credentials" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">OFFICIAL CREDENTIALS &amp; CERTIFICATES</span>
+        <h2 class="section-title">인허가 및 공식 등록증</h2>
+        <p class="section-subtitle">
+          관공서 입찰·수의계약, 항만·선박 보안 출입, 기업·병원 시설관리 계약에 필요한 면허와 <strong>청소대행사 수료증</strong>, 배상책임보험을 완비했습니다. 카드를 클릭하시면 상세 내용을 열람할 수 있습니다.
+        </p>
+      </div>
+
+      <div id="creds-grid" class="creds-grid"></div>
     </div>
   </section>
 
@@ -1970,59 +1843,6 @@
         }
       ];
 
-      var CHECKLIST_DATA = {
-        movein: [
-          "창틀 레일·유리창·베란다 분진 흡입 및 내부 세정",
-          "주방 후드·상하부장 내부 선반 위·아래 세정",
-          "화장실 벽면 백시멘트 제거",
-          "천장형 에어컨 필터 청소",
-          "신축 현관문 보양지 제거",
-          "인테리어 후 분진 청소 및 가구 보양지 제거"
-        ],
-        office: [
-          "전용 사무실·회의실 정기 위생 관리 (주 1회)",
-          "탕비실·화장실 위생 세정 및 공간 살균·소독",
-          "사용 중인 상가·사무실 대청소",
-          "준공청소 완료 후 이사 후 부분 청소 (요금 발생)",
-          "천장형 에어컨 필터 탈거 후 청소 (요금 발생)",
-          "데코타일 바닥 왁스 코팅 (2회)",
-          "사전 날짜 협의 후 무료 방문 견적"
-        ],
-        hospital: [
-          "접수·대기실 및 진료실·처치실 위생 관리",
-          "복도·로비 데코타일 바닥 왁스 코팅 (2회)",
-          "사용 중인 병원 대청소",
-          "인테리어 준공청소 완료 후 이사 후 부분 청소 (요금 발생)",
-          "천장형 에어컨 필터 탈거 후 청소 (요금 발생)",
-          "무료 방문 견적"
-        ],
-        factory: [
-          "공장 내부 바닥 유분·분진 산업용 장비 세정",
-          "상부 배관·구조물·창틀 고소 먼지 제거",
-          "사전 날짜 협의 후 무료 방문 견적"
-        ],
-        ship: [
-          "여객선·상선 선실 내부 바닥 청소 및 가구 청소",
-          "조타실·선원실·복도 가구 및 유리 클리닝",
-          "사전 날짜 협의 후 무료 방문 견적"
-        ],
-        floor: [
-          "데코타일·아스타일·에폭시 바닥 박리 및 왁스 코팅",
-          "데코타일 제거 후 본드 제거",
-          "사전 날짜 협의 후 무료 방문 견적"
-        ],
-        carpet: [
-          "카페트 원상 복구 청소",
-          "사무실·호텔·로비 타일카페트 얼룩·진드기 케어",
-          "사전 날짜 협의 후 무료 방문 견적"
-        ],
-        public: [
-          "청사·공공기관·학교 정기 및 대청소 용역",
-          "나라장터(G2B)·수의계약 행정 서류 완비",
-          "사전 날짜 협의 후 무료 방문 견적"
-        ]
-      };
-
       var CREDENTIALS_DATA = [
         {
           id: "biz",
@@ -2079,9 +1899,6 @@
           desc: "시공 중 발생할 수 있는 예기치 못한 시설물 파손 및 대물·대인 사고 배상 보장"
         }
       ];
-
-      var activeChecklistId = SERVICES_DATA[0].id;
-      var checkedMap = {};
 
       function showToast(message) {
         var toast = document.getElementById("toast-msg");
@@ -2198,70 +2015,6 @@
               e.preventDefault();
               openServiceModal(this.getAttribute("data-service-id"));
             }
-          });
-        }
-      }
-
-      function renderChecklist() {
-        var tabsEl = document.getElementById("checklist-tabs");
-        var itemsEl = document.getElementById("checklist-items-grid");
-        var titleEl = document.getElementById("checklist-active-title");
-        var countEl = document.getElementById("checklist-count-badge");
-        if (!tabsEl || !itemsEl || !titleEl || !countEl) return;
-
-        var tabsHtml = "";
-        var currentService = SERVICES_DATA[0];
-        for (var i = 0; i < SERVICES_DATA.length; i++) {
-          var s = SERVICES_DATA[i];
-          var isActive = s.id === activeChecklistId;
-          if (isActive) currentService = s;
-          tabsHtml +=
-            '<button type="button" class="check-tab-btn' + (isActive ? ' active' : '') + '" data-tab-id="' + s.id + '">' +
-              s.title +
-            '</button>';
-        }
-        tabsEl.innerHTML = tabsHtml;
-
-        var tabBtns = tabsEl.querySelectorAll(".check-tab-btn");
-        for (var j = 0; j < tabBtns.length; j++) {
-          tabBtns[j].addEventListener("click", function () {
-            activeChecklistId = this.getAttribute("data-tab-id");
-            renderChecklist();
-          });
-        }
-
-        titleEl.textContent = currentService.title + " 사전 체크리스트";
-        if (!checkedMap[currentService.id]) {
-          checkedMap[currentService.id] = {};
-        }
-
-        var listItems = CHECKLIST_DATA[currentService.id] || [];
-        var selectedCount = 0;
-        var itemsHtml = "";
-        for (var k = 0; k < listItems.length; k++) {
-          var itemText = listItems[k];
-          var isChecked = Boolean(checkedMap[currentService.id][k]);
-          if (isChecked) selectedCount++;
-          itemsHtml +=
-            '<label class="check-item-label">' +
-              '<input type="checkbox" data-item-idx="' + k + '"' + (isChecked ? ' checked' : '') + ' />' +
-              '<span class="check-item-text">' + itemText + '</span>' +
-            '</label>';
-        }
-        itemsEl.innerHTML = itemsHtml;
-        countEl.textContent = selectedCount + "개 선택됨";
-
-        var checkboxes = itemsEl.querySelectorAll('input[type="checkbox"]');
-        for (var m = 0; m < checkboxes.length; m++) {
-          checkboxes[m].addEventListener("change", function () {
-            var idx = this.getAttribute("data-item-idx");
-            checkedMap[currentService.id][idx] = this.checked;
-            var cnt = 0;
-            var keys = Object.keys(checkedMap[currentService.id]);
-            for (var x = 0; x < keys.length; x++) {
-              if (checkedMap[currentService.id][keys[x]]) cnt++;
-            }
-            countEl.textContent = cnt + "개 선택됨";
           });
         }
       }
@@ -2512,38 +2265,6 @@
           }
         });
 
-        var applyBtn = document.getElementById("apply-checklist-btn");
-        if (applyBtn) {
-          applyBtn.addEventListener("click", function () {
-            var currentService = SERVICES_DATA[0];
-            for (var i = 0; i < SERVICES_DATA.length; i++) {
-              if (SERVICES_DATA[i].id === activeChecklistId) {
-                currentService = SERVICES_DATA[i];
-                break;
-              }
-            }
-            var listItems = CHECKLIST_DATA[currentService.id] || [];
-            var selected = [];
-            var map = checkedMap[currentService.id] || {};
-            for (var j = 0; j < listItems.length; j++) {
-              if (map[j]) selected.push("- " + listItems[j]);
-            }
-            if (selected.length === 0) {
-              showToast("체크리스트에서 원하시는 항목을 먼저 선택해 주세요.");
-              return;
-            }
-            var selectEl = document.getElementById("quote-service");
-            var msgEl = document.getElementById("quote-message");
-            if (selectEl) selectEl.value = currentService.title;
-            if (msgEl) {
-              msgEl.value = "[" + currentService.title + " 희망 항목]\n" + selected.join("\n");
-            }
-            showToast("선택하신 " + selected.length + "개 항목이 견적서에 반영되었습니다.");
-            var quoteSec = document.getElementById("quote");
-            if (quoteSec) quoteSec.scrollIntoView({ behavior: "smooth" });
-          });
-        }
-
         var quoteForm = document.getElementById("quote-form");
         if (quoteForm) {
           quoteForm.addEventListener("submit", function (e) {
@@ -2568,7 +2289,6 @@
       }
 
       renderServicesGrid();
-      renderChecklist();
       renderCredentials();
       initEvents();
     })();
